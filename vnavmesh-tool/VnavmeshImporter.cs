@@ -48,14 +48,14 @@ internal sealed class VnavmeshPackage
 /// </summary>
 internal static class VnavmeshImporter
 {
-    private const string UserAgent = "vnavmesh-tool/1.0.3.0";
+    private const string UserAgent = "vnavmesh-tool/1.0.4.0";
 
     internal const string VersionsFolderName = "Versions";
     internal const string GlobalFolderName = "Global";
     internal const string ChinaFolderName = "CN";
 
     internal const string GlobalRepositoryUrl = "https://puni.sh/api/repository/veyn";
-    internal const string ChinaRepositoryUrl = "https://raw.githubusercontent.com/AtmoOmen/DalamudPlugins/main/pluginmaster.json";
+    internal const string ChinaRepositoryUrl = "https://plugins.atmoomen.top/pluginmaster.json";
 
     private static readonly TimeSpan UnloadTimeout = TimeSpan.FromSeconds(150);
     private static readonly TimeSpan LoadTimeout = TimeSpan.FromSeconds(150);
