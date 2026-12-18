@@ -3,7 +3,7 @@
 上游项目：
 
 - 国际服版 vnavmesh（awgil/ffxiv_navmesh）：https://github.com/awgil/ffxiv_navmesh
-- 中国服版 vnavmesh（AtmoOmen/ffxiv_navmesh-cn）：https://github.com/AtmoOmen/ffxiv_navmesh-cn
+- 中国服版 vnavmesh（noidontwantowork/vnavmesh-CN，fork 自 AtmoOmen/ffxiv_navmesh-cn）：https://github.com/noidontwantowork/vnavmesh-CN
 
 在卫月（Dalamud）框架内一键切换 **国际服版 vnavmesh** 与 **中国服版 vnavmesh** 的小工具。
 
@@ -125,7 +125,7 @@ pluginConfigs\
 窗口底部「导入 / 更新 vnavmesh」折叠区有两个按钮：
 
 - **扫描并导入新版本 vnavmesh**：扫描 `%APPDATA%\XIVLauncherCN\installedPlugins\vnavmesh\*`（以及国际服启动器的同名目录），分别识别国际服版与中国服版，与 `Versions\Global` / `Versions\CN` 里的版本号对比；本地库里的版本更新时，用它替换对应槽位。槽位里原本在运行的插件会被安全卸载、替换文件后再重新加载。
-- **直接线上更新 vnavmesh**：直接读取上游插件库（国际服 `puni.sh/api/repository/veyn`、中国服 `plugins.atmoomen.top/pluginmaster.json`），按 `InternalName == "vnavmesh"` 找到每个库里的最新版本与下载链接；版本更新时下载 zip、解压到对应槽位、更新完成后删除临时文件。走系统代理（`127.0.0.1:10853` / `10852` / `7890`）作为直连失败时的兜底。
+- **直接线上更新 vnavmesh**：直接读取上游插件库（国际服 `puni.sh/api/repository/veyn`、中国服 `raw.githubusercontent.com/noidontwantowork/vnavmesh-CN/CN/pluginmaster.json`），按 `InternalName == "vnavmesh"` 找到每个库里的最新版本与下载链接；版本更新时下载 zip、解压到对应槽位、更新完成后删除临时文件。走系统代理（`127.0.0.1:10853` / `10852` / `7890`）作为直连失败时的兜底。
 
 两个按钮都只动 `Versions\Global` / `Versions\CN`，不会碰 `installedPlugins` 里的副本。导入或更新后建议执行任意一种切换，让插件重新接管 vnavmesh 的开关状态。
 
